@@ -12,7 +12,7 @@ cd rainy-day-fund-website
 python3 -m http.server 8000 --directory site
 ```
 
-Open `http://localhost:8000/`. Run `git pull` from the checkout to get later updates. Access to the private repository requires an invited GitHub account.
+Open `http://localhost:8000/`. Run `git pull` from the checkout to get later updates. The repository is publicly accessible.
 
 ## File guide
 
